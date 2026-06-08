@@ -286,8 +286,8 @@ MIT License — Free to use, modify, and distribute.
 
 ## 👨‍💻 Authors
 
-Algorithm Visualizer — College Major Project 2025
+Algorithm Visualizer — techgeeta
 
 ---
 
-*Built with ❤️ for learning*
+*Built with  for learning*
